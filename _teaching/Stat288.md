@@ -9,7 +9,7 @@ location: "Cambridge, MA"
 ---
 **Instructors:** [Xiao-Li Meng](https://statistics.fas.harvard.edu/people/xiao-li-meng) and [Adel Daoud](https://adeldaoud.com/) 
 
-**Years TAed**: Spring 2024, Spring 2025
+**Years TAed**: Spring 2024, 2025, 2027
 
 
 Course Abstract
