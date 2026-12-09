@@ -15,3 +15,6 @@ I am a Ph.D. student in the [Harvard Department of Statistics](https://statistic
 
 I also love to read and think about the history, philosophy, and sociology of statistics. 
 
+**Recent Updates**
+* October 2026 — I received Harvard’s 2026 Derek C. Bok Award for Excellence in Graduate Student Teaching of Undergraduates. Read the [announcement](https://gsas.harvard.edu/news/2026-bok-awards-excellence-graduate-student-teaching-undergraduates) and [interview](statistics.fas.harvard.edu/news/2026/12/kyla-chasalow-receives-2026-derek-c-bok-award-excellence-graduate-student-teaching).
+* August 2026 — I organized a Topic-Contributed Paper Session at the ASA Joint Statistical Meetings (JSM) titled "Record Linkage and Downstream Inference: Challenges and Innovations" and presented my work in progress ``A Proximal Inference Approach to Statistical Analysis after Record Linkage.''
